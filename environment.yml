@@ -1,0 +1,15 @@
+name: student-performance-prediction-system
+channels:
+  - defaults
+dependencies:
+  - python=3.8
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - jupyter
+  - pip
+  - pip:
+      - ipykernel
+      - notebook

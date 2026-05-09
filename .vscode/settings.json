@@ -1,0 +1,11 @@
+{
+    "python.pythonPath": "path/to/your/python/interpreter",
+    "jupyter.notebookFileRoot": "${workspaceFolder}/notebooks",
+    "python.autoComplete.extraPaths": [
+        "${workspaceFolder}/src"
+    ],
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.formatting.provider": "black",
+    "editor.formatOnSave": true
+}

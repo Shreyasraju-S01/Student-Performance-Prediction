@@ -1,0 +1,28 @@
+# Configuration settings for the Student Performance Prediction System
+data:
+  raw_data_path: "data/raw/"
+  processed_data_path: "data/processed/"
+
+model:
+  type: "RandomForest"  # Specify the type of model to be used
+  parameters:
+    n_estimators: 100
+    max_depth: 10
+    random_state: 42
+
+features:
+  selected_features: 
+    - "feature1"
+    - "feature2"
+    - "feature3"
+
+evaluation:
+  metrics:
+    - "accuracy"
+    - "f1_score"
+    - "precision"
+    - "recall"
+
+logging:
+  level: "INFO"
+  log_file: "logs/project.log"

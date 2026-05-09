@@ -1,0 +1,9 @@
+{
+    "python.pythonPath": "path/to/your/python/interpreter",
+    "editor.formatOnSave": true,
+    "python.formatting.provider": "autopep8",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "jupyter.enableIntelliSense": true,
+    "jupyter.jupyterServerType": "local"
+}
